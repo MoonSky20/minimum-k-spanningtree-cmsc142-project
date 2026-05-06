@@ -1,4 +1,4 @@
-// gcc CMSC_142_Project-BruteForce.c && ./a.out < 15test.in
+// gcc kmst_bruteforce.c && ./a.out < 15test.in
 
 #include <stdio.h>
 #include <stdlib.h>
